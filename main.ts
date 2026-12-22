@@ -1,3 +1,7 @@
+// The Astronomer's Study — a Victorian observatory escape room. One candlelit room, three locks:
+// a brass key under the star atlases, a torn note pointing at the comet painting's plaque (1887),
+// a keypad safe holding the iron key, and the padlocked door. Built for the make.fun escape-room
+// bounty; the entry program below copies game/ and screenshots/ out and writes the judge's dossier.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
